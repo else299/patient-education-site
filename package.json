@@ -1,0 +1,23 @@
+{
+  "name": "patient-education-site",
+  "version": "1.0.0",
+  "description": "Cardiovascular education resources for patients and clinicians",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/else299/patient-education-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/else299/patient-education-site/issues"
+  },
+  "homepage": "https://github.com/else299/patient-education-site#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
