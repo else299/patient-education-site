@@ -33,6 +33,11 @@ a:hover {
   text-decoration: underline;
 }
 
+.top-bar {
+  height: 4px;
+  background: var(--accent);
+}
+
 nav {
   border-bottom: 1px solid var(--border);
   padding: 1rem 1.5rem;
@@ -112,6 +117,48 @@ li {
   font-size: 1.15rem;
   color: var(--text-light);
   margin-bottom: 2rem;
+}
+
+.home h1 {
+  font-size: 2.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.home .subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.intro p:last-child {
+  margin-bottom: 0;
+}
+
+.condition-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1rem;
+}
+
+.condition-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.condition-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.condition-links a {
+  font-size: 0.95rem;
 }
 
 .key-points {
@@ -224,8 +271,8 @@ footer {
   border-top: 1px solid var(--border);
   padding: 1.5rem;
   text-align: center;
-  font-size: 0.85rem;
-  color: var(--text-light);
+  font-size: 0.8rem;
+  color: #999;
 }
 
 @media (max-width: 600px) {

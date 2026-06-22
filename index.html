@@ -5,47 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CardioEd — Cardiovascular Education</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♥</text></svg>">
 </head>
 <body>
+  <div class="top-bar"></div>
   <nav>
     <div class="nav-inner">
       <span class="site-name">CardioEd</span>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html">Conditions</a></li>
-      </ul>
     </div>
   </nav>
 
-  <main>
+  <main class="home">
     <h1>Cardiovascular Education</h1>
     <p class="subtitle">Free resources for patients and the clinicians who care for them.</p>
 
-    <p>I am a cardiologist. I built this for my patients and for the clinicians I work with in community and safety-net clinics.</p>
+    <div class="intro">
+      <p>I am a cardiologist. I built this for my patients and for the clinicians I work with in community and safety-net clinics.</p>
+      <p>I want my patients to understand their conditions. I want my colleagues to see what I prioritize and why.</p>
+    </div>
 
-    <p>I want my patients to understand their conditions. I want my colleagues to see what I prioritize and why.</p>
-
-    <p>For educational purposes only.</p>
-
-    <h2>Conditions</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Condition</th>
-          <th>Patient</th>
-          <th>Clinician</th>
-          <th>Edge Cases</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Atrial Fibrillation</td>
-          <td><a href="conditions/atrial-fibrillation/patient.html">Patient</a></td>
-          <td><a href="conditions/atrial-fibrillation/clinician.html">Clinician</a></td>
-          <td><a href="conditions/atrial-fibrillation/edge-cases.html">Edge Cases</a></td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="condition-card">
+      <h2>Atrial Fibrillation</h2>
+      <div class="condition-links">
+        <a href="conditions/atrial-fibrillation/patient.html">Patient</a>
+        <a href="conditions/atrial-fibrillation/clinician.html">Clinician</a>
+        <a href="conditions/atrial-fibrillation/edge-cases.html">Edge Cases</a>
+      </div>
+    </div>
   </main>
 
   <footer>
